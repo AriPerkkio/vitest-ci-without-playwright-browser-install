@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:container": "vitest run --config vitest.config.container.ts"
   },
   "devDependencies": {
     "@vitest/browser-playwright": "^4.1.10",
